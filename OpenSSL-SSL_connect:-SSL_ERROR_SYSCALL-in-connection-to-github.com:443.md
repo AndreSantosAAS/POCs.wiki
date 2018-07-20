@@ -1,0 +1,1 @@
+The topic discussed on [https://github.com/angular/angular-phonecat/issues/212](https://github.com/angular/angular-phonecat/issues/212) has solved the problem
